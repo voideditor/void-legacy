@@ -13,20 +13,20 @@ Use AI agents on your codebase, checkpoint and visualize changes, and bring any 
 
 This repo contains the full sourcecode for Void's Desktop app. If you're new, welcome!
 
-- 🧭 [Website](https://voideditor.com)
+- 🧭 [Website](https://legacy.voideditor.com)
 
 - 🚙 [Roadmap](https://github.com/orgs/voideditor/projects/2)
 
-- 🔨 [Contribute](https://github.com/voideditor/void/blob/main/HOW_TO_CONTRIBUTE.md)
+- 🔨 [Contribute](https://github.com/voideditor/void-legacy/blob/main/HOW_TO_CONTRIBUTE.md)
 
 
 
 
 ## Reference
 
-Void is a fork of the [vscode](https://github.com/microsoft/vscode) repository. For a guide to our codebase, see [VOID_CODEBASE_GUIDE](https://github.com/voideditor/void/blob/main/VOID_CODEBASE_GUIDE.md).
+Void is a fork of the [vscode](https://github.com/microsoft/vscode) repository. For a guide to our codebase, see [VOID_CODEBASE_GUIDE](https://github.com/voideditor/void-legacy/blob/main/VOID_CODEBASE_GUIDE.md).
 
-For a guide on how to develop your own version of Void, see [HOW_TO_CONTRIBUTE](https://github.com/voideditor/void/blob/main/HOW_TO_CONTRIBUTE.md) and [void-builder](https://github.com/voideditor/void-builder).
+For a guide on how to develop your own version of Void, see [HOW_TO_CONTRIBUTE](https://github.com/voideditor/void-legacy/blob/main/HOW_TO_CONTRIBUTE.md) and [void-builder](https://github.com/voideditor/void-builder).
 
 
 
@@ -39,11 +39,11 @@ You can always reach us in our [Discord server](https://discord.gg/RSNjgaugJs) o
 
 To view a list of newer Void forks, see [Void Forks](http://github.com/voideditor/void-forks/).
 
-To download an old version of Void, see [Releases](https://github.com/voideditor/void/releases).
+To download an old version of Void, see [Releases](https://github.com/voideditor/void-legacy/releases).
 
 ## VS Code Contributions
 
-Beyond building an embedded product into VS Code, we did a lot to extend VS Code. If you're working VS Code yourself, you might want to reference our changes and see our [Codebase Guide](https://github.com/voideditor/void/blob/main/VOID_CODEBASE_GUIDE.md) and [How to Contribute](https://github.com/voideditor/void/blob/main/HOW_TO_CONTRIBUTE.md).
+Beyond building an embedded product into VS Code, we did a lot to extend VS Code. If you're working VS Code yourself, you might want to reference our changes and see our [Codebase Guide](https://github.com/voideditor/void-legacy/blob/main/VOID_CODEBASE_GUIDE.md) and [How to Contribute](https://github.com/voideditor/void-legacy/blob/main/HOW_TO_CONTRIBUTE.md).
 
 - We mount React + Tailwind. This is not possible in plain VS Code, and required extending the build pipeline to compile React and [scope](https://github.com/andrewpareles/scope-tailwind) Tailwind ourselves.
 
