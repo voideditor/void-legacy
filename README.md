@@ -1,3 +1,5 @@
+This repo is a backup of the legacy version of https://github.com/voideditor/void.
+
 # Welcome to Void.
 
 <div align="center">
