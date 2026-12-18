@@ -1,4 +1,4 @@
-This repo is a backup of the legacy version of https://github.com/voideditor/void.
+This repo is a backup of the legacy version of the Void repo: https://github.com/voideditor/void/tree/legacy.
 
 # Welcome to Void.
 
